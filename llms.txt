@@ -2,33 +2,33 @@
 
 Live ranking of the most starred AI agent skill repositories on GitHub, updated hourly by GitHub Actions from the GitHub Search API.
 
-Generated: 2026-11-29 10:28:27 UTC. Total repositories tracked: 415.
+Generated: 2026-11-29 19:17:19 UTC. Total repositories tracked: 415.
 
 ## Top 10 most starred skill repositories
 
-1. morluto/rea: 482674 stars. Reverse engineer anything with agents, from app behavior down to native binaries. (https://github.com/morluto/rea)
-2. affaan-m/ECC: 312679 stars. The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (https://github.com/affaan-m/ECC)
-3. multica-ai/andrej-karpathy-skills: 236946 stars. A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. (https://github.com/multica-ai/andrej-karpathy-skills)
-4. anthropics/skills: 202089 stars. Public repository for Agent Skills (https://github.com/anthropics/skills)
-5. DietrichGebert/ponytail: 201056 stars. Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (https://github.com/DietrichGebert/ponytail)
-6. nextlevelbuilder/ui-ux-pro-max-skill: 155721 stars. An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-7. Graphify-Labs/graphify: 154754 stars. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, ... (https://github.com/Graphify-Labs/graphify)
-8. Leonxlnx/taste-skill: 122793 stars. Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (https://github.com/Leonxlnx/taste-skill)
-9. addyosmani/agent-skills: 121134 stars. Production-grade engineering skills for AI coding agents. (https://github.com/addyosmani/agent-skills)
-10. thedotmack/claude-mem: 120524 stars. Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla... (https://github.com/thedotmack/claude-mem)
+1. morluto/rea: 483159 stars. Reverse engineer anything with agents, from app behavior down to native binaries. (https://github.com/morluto/rea)
+2. affaan-m/ECC: 312886 stars. The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (https://github.com/affaan-m/ECC)
+3. multica-ai/andrej-karpathy-skills: 237114 stars. A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. (https://github.com/multica-ai/andrej-karpathy-skills)
+4. anthropics/skills: 202251 stars. Public repository for Agent Skills (https://github.com/anthropics/skills)
+5. DietrichGebert/ponytail: 201326 stars. Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (https://github.com/DietrichGebert/ponytail)
+6. nextlevelbuilder/ui-ux-pro-max-skill: 155889 stars. An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+7. Graphify-Labs/graphify: 154922 stars. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, ... (https://github.com/Graphify-Labs/graphify)
+8. Leonxlnx/taste-skill: 122983 stars. Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (https://github.com/Leonxlnx/taste-skill)
+9. addyosmani/agent-skills: 121290 stars. Production-grade engineering skills for AI coding agents. (https://github.com/addyosmani/agent-skills)
+10. thedotmack/claude-mem: 120618 stars. Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla... (https://github.com/thedotmack/claude-mem)
 
 ## Trending new skill repositories (last 30 days)
 
-1. janestreet/agent_skills: 12234 stars. Agent skills (https://github.com/janestreet/agent_skills)
-2. erkamyaman/rust-anything: 11313 stars. Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell. (https://github.com/erkamyaman/rust-anything)
-3. mromidev/claude-animated-shorts: 5487 stars. Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion (https://github.com/mromidev/claude-animated-shorts)
-4. caru-ini/stack-diagram: 2993 stars. Agent skill: describe your stack in a sentence, get an architecture diagram with official logos (https://github.com/caru-ini/stack-diagram)
-5. zhanghao123vip/ai-manju-skills: 1072 stars. 21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek (https://github.com/zhanghao123vip/ai-manju-skills)
-6. yucezerey/turkish-anti-ai-skill: 335 stars. Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan cümle mimarisi ve TDK hatalarını) temizleyen Agent Skill ve Humanizer paketi. (https://github.com/yucezerey/turkish-anti-ai-skill)
+1. janestreet/agent_skills: 12266 stars. Agent skills (https://github.com/janestreet/agent_skills)
+2. erkamyaman/rust-anything: 11482 stars. Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell. (https://github.com/erkamyaman/rust-anything)
+3. mromidev/claude-animated-shorts: 5556 stars. Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion (https://github.com/mromidev/claude-animated-shorts)
+4. caru-ini/stack-diagram: 2998 stars. Agent skill: describe your stack in a sentence, get an architecture diagram with official logos (https://github.com/caru-ini/stack-diagram)
+5. zhanghao123vip/ai-manju-skills: 1076 stars. 21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek (https://github.com/zhanghao123vip/ai-manju-skills)
+6. yucezerey/turkish-anti-ai-skill: 336 stars. Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan cümle mimarisi ve TDK hatalarını) temizleyen Agent Skill ve Humanizer paketi. (https://github.com/yucezerey/turkish-anti-ai-skill)
 7. mrhlaingbwardev/agentic-hacking-skills: 330 stars. AI-Powered Web Security & Automation - Official bonus skills, agents & MCP configs for the 'Agentic Hacking' ebook (28 SKILL.md templates) (https://github.com/mrhlaingbwardev/agentic-hacking-skills)
 8. vikramkathole23/exasol-agent-skills: 210 stars. Exasol Agent Skills: AI Agent Utilities for Database Operations (https://github.com/vikramkathole23/exasol-agent-skills)
-9. tammo1007/alyn: 131 stars. The best AI skills for Claude Code, Cursor and Codex, ranked every week. CLI, Alyn MCP and skills. (https://github.com/tammo1007/alyn)
-10. HY-hue113/ppt-effects: 108 stars. 把调好的 PPT 动效存成可复用配方：10 个效果，每个含 spec 与参考件，给图给字即可出同款动画 (https://github.com/HY-hue113/ppt-effects)
+9. tammo1007/alyn: 134 stars. The best AI skills for Claude Code, Cursor and Codex, ranked every week. CLI, Alyn MCP and skills. (https://github.com/tammo1007/alyn)
+10. HY-hue113/ppt-effects: 111 stars. 把调好的 PPT 动效存成可复用配方：10 个效果，每个含 spec 与参考件，给图给字即可出同款动画 (https://github.com/HY-hue113/ppt-effects)
 
 ## Full data
 
