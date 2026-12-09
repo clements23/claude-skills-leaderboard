@@ -2,29 +2,29 @@
 
 Live ranking of the most starred AI agent skill repositories on GitHub, updated hourly by GitHub Actions from the GitHub Search API.
 
-Generated: 2026-12-09 00:44:38 UTC. Total repositories tracked: 417.
+Generated: 2026-12-09 12:49:44 UTC. Total repositories tracked: 417.
 
 ## Top 10 most starred skill repositories
 
-1. morluto/rea: 493708 stars. Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (https://github.com/morluto/rea)
-2. affaan-m/ECC: 319540 stars. The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (https://github.com/affaan-m/ECC)
-3. multica-ai/andrej-karpathy-skills: 239481 stars. A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. (https://github.com/multica-ai/andrej-karpathy-skills)
-4. DietrichGebert/ponytail: 207286 stars. Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (https://github.com/DietrichGebert/ponytail)
-5. anthropics/skills: 205930 stars. Public repository for Agent Skills (https://github.com/anthropics/skills)
-6. nextlevelbuilder/ui-ux-pro-max-skill: 161189 stars. An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-7. Graphify-Labs/graphify: 158652 stars. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, ... (https://github.com/Graphify-Labs/graphify)
-8. garrytan/gstack: 142948 stars. Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. (https://github.com/garrytan/gstack)
-9. Leonxlnx/taste-skill: 127191 stars. Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (https://github.com/Leonxlnx/taste-skill)
-10. pbakaus/impeccable: 124121 stars. The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (https://github.com/pbakaus/impeccable)
+1. morluto/rea: 494275 stars. Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (https://github.com/morluto/rea)
+2. affaan-m/ECC: 319885 stars. The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (https://github.com/affaan-m/ECC)
+3. multica-ai/andrej-karpathy-skills: 239608 stars. A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. (https://github.com/multica-ai/andrej-karpathy-skills)
+4. DietrichGebert/ponytail: 207614 stars. Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (https://github.com/DietrichGebert/ponytail)
+5. anthropics/skills: 206174 stars. Public repository for Agent Skills (https://github.com/anthropics/skills)
+6. nextlevelbuilder/ui-ux-pro-max-skill: 161482 stars. An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+7. Graphify-Labs/graphify: 158896 stars. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, ... (https://github.com/Graphify-Labs/graphify)
+8. garrytan/gstack: 142999 stars. Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. (https://github.com/garrytan/gstack)
+9. Leonxlnx/taste-skill: 127434 stars. Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (https://github.com/Leonxlnx/taste-skill)
+10. pbakaus/impeccable: 124362 stars. The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (https://github.com/pbakaus/impeccable)
 
 ## Trending new skill repositories (last 30 days)
 
-1. erkamyaman/rust-anything: 15317 stars. Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (https://github.com/erkamyaman/rust-anything)
-2. EL4CTEO/fast-anything: 7057 stars. Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C... (https://github.com/EL4CTEO/fast-anything)
-3. erkamyaman/unslop-anything: 3413 stars. Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. (https://github.com/erkamyaman/unslop-anything)
-4. fengyiqicoder/awesome-fable-5.2: 2252 stars. Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 302 live works (every link checked) + 174 video demos, each with a GIF preview and creator credit. Updated dail... (https://github.com/fengyiqicoder/awesome-fable-5.2)
+1. erkamyaman/rust-anything: 15517 stars. Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (https://github.com/erkamyaman/rust-anything)
+2. EL4CTEO/fast-anything: 7119 stars. Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C... (https://github.com/EL4CTEO/fast-anything)
+3. erkamyaman/unslop-anything: 3454 stars. Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. (https://github.com/erkamyaman/unslop-anything)
+4. fengyiqicoder/awesome-fable-5.2: 2352 stars. Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated dail... (https://github.com/fengyiqicoder/awesome-fable-5.2)
 5. tammo1007/alyn: 154 stars. The best AI skills for Claude Code, Cursor and Codex, ranked every week. CLI, Alyn MCP and skills. (https://github.com/tammo1007/alyn)
-6. GuBarone/ats-resume-ai-skill: 102 stars. Skill universal para LLMs (Gemini, ChatGPT, Claude) focada em reescrever e estruturar currículos para contornar filtros ATS e algoritmos de triagem. (https://github.com/GuBarone/ats-resume-ai-skill)
+6. huangzhuzhu75-bit/game-release-guard: 129 stars. Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop 10-second one-click unpacking & reverse engineering with zero game bloat. (https://github.com/huangzhuzhu75-bit/game-release-guard)
 
 ## Full data
 
