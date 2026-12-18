@@ -2,27 +2,27 @@
 
 Live ranking of the most starred AI agent skill repositories on GitHub, updated hourly by GitHub Actions from the GitHub Search API.
 
-Generated: 2026-12-17 22:50:22 UTC. Total repositories tracked: 414.
+Generated: 2026-12-18 02:22:31 UTC. Total repositories tracked: 414.
 
 ## Top 10 most starred skill repositories
 
-1. morluto/rea: 502879 stars. Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (https://github.com/morluto/rea)
-2. affaan-m/ECC: 324355 stars. The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (https://github.com/affaan-m/ECC)
-3. multica-ai/andrej-karpathy-skills: 241740 stars. A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. (https://github.com/multica-ai/andrej-karpathy-skills)
-4. DietrichGebert/ponytail: 215385 stars. Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (https://github.com/DietrichGebert/ponytail)
-5. anthropics/skills: 209065 stars. Public repository for Agent Skills (https://github.com/anthropics/skills)
-6. nextlevelbuilder/ui-ux-pro-max-skill: 164969 stars. An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-7. Graphify-Labs/graphify: 162139 stars. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, ... (https://github.com/Graphify-Labs/graphify)
-8. garrytan/gstack: 144649 stars. Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. (https://github.com/garrytan/gstack)
-9. Leonxlnx/taste-skill: 130353 stars. Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (https://github.com/Leonxlnx/taste-skill)
-10. pbakaus/impeccable: 127747 stars. The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (https://github.com/pbakaus/impeccable)
+1. morluto/rea: 502995 stars. Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (https://github.com/morluto/rea)
+2. affaan-m/ECC: 324398 stars. The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (https://github.com/affaan-m/ECC)
+3. multica-ai/andrej-karpathy-skills: 241766 stars. A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. (https://github.com/multica-ai/andrej-karpathy-skills)
+4. DietrichGebert/ponytail: 215470 stars. Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (https://github.com/DietrichGebert/ponytail)
+5. anthropics/skills: 209104 stars. Public repository for Agent Skills (https://github.com/anthropics/skills)
+6. nextlevelbuilder/ui-ux-pro-max-skill: 165012 stars. An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+7. Graphify-Labs/graphify: 162173 stars. Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, ... (https://github.com/Graphify-Labs/graphify)
+8. garrytan/gstack: 144678 stars. Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. (https://github.com/garrytan/gstack)
+9. Leonxlnx/taste-skill: 130438 stars. Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (https://github.com/Leonxlnx/taste-skill)
+10. pbakaus/impeccable: 127802 stars. The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. (https://github.com/pbakaus/impeccable)
 
 ## Trending new skill repositories (last 30 days)
 
-1. EL4CTEO/fast-anything: 7764 stars. Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plu... (https://github.com/EL4CTEO/fast-anything)
-2. DeadInternetStudios/100x-engineer-skill: 7669 stars. 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (https://github.com/DeadInternetStudios/100x-engineer-skill)
-3. nexu-io/opengame: 7116 stars. The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeCha... (https://github.com/nexu-io/opengame)
-4. doorlessai/explainer-video: 3178 stars. Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, A... (https://github.com/doorlessai/explainer-video)
+1. EL4CTEO/fast-anything: 7791 stars. Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plu... (https://github.com/EL4CTEO/fast-anything)
+2. DeadInternetStudios/100x-engineer-skill: 7680 stars. 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code (https://github.com/DeadInternetStudios/100x-engineer-skill)
+3. nexu-io/opengame: 7134 stars. The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeCha... (https://github.com/nexu-io/opengame)
+4. doorlessai/explainer-video: 3225 stars. Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, A... (https://github.com/doorlessai/explainer-video)
 5. huangzhuzhu75-bit/game-release-guard: 183 stars. Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, obfuscate builds, and protect game code & assets from unpacking. (https://github.com/huangzhuzhu75-bit/game-release-guard)
 6. DeadInternetStudios/dead-internet-skills: 148 stars.  (https://github.com/DeadInternetStudios/dead-internet-skills)
 7. heuv-technologies/graviola-skills: 112 stars. Official Graviola AI-agent skills for investor research, fundraising, go-to-market experiments, recruiting, and hiring. Connect the Graviola people-search workspace through MCP to research people, co... (https://github.com/heuv-technologies/graviola-skills)
