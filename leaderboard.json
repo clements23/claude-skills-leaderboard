@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:03:53.842Z",
+  "generated_at": "2026-12-26T05:58:05.316Z",
   "source": "github-search-api",
   "queries": [
     "topic:claude-skills",
@@ -13,111 +13,111 @@
     {
       "repository": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "stars": 510821,
-      "forks": 121434,
+      "stars": 510995,
+      "forks": 121458,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "created_at": "2026-04-14T00:51:32Z"
     },
     {
       "repository": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 328924,
-      "forks": 47939,
+      "stars": 329093,
+      "forks": 47965,
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "created_at": "2026-01-18T00:51:51Z"
     },
     {
       "repository": "multica-ai/andrej-karpathy-skills",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
-      "stars": 243181,
-      "forks": 24209,
+      "stars": 243225,
+      "forks": 24210,
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "created_at": "2026-01-27T03:53:13Z"
     },
     {
       "repository": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 219727,
-      "forks": 13015,
+      "stars": 219806,
+      "forks": 13025,
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "created_at": "2026-06-12T00:52:37Z"
     },
     {
       "repository": "anthropics/skills",
       "url": "https://github.com/anthropics/skills",
-      "stars": 212244,
-      "forks": 24746,
+      "stars": 212298,
+      "forks": 24752,
       "description": "Public repository for Agent Skills",
       "created_at": "2025-09-22T15:53:31Z"
     },
     {
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 171737,
-      "forks": 17865,
+      "stars": 172006,
+      "forks": 17888,
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "created_at": "2025-11-30T11:36:31Z"
     },
     {
       "repository": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "stars": 164966,
-      "forks": 15949,
+      "stars": 165017,
+      "forks": 15953,
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "created_at": "2026-04-03T15:49:07Z"
     },
     {
       "repository": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 145809,
-      "forks": 21528,
+      "stars": 145830,
+      "forks": 21529,
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "created_at": "2026-03-11T21:22:45Z"
     },
     {
       "repository": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 133588,
-      "forks": 9081,
+      "stars": 133654,
+      "forks": 9086,
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "created_at": "2026-02-19T21:44:05Z"
     },
     {
       "repository": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 130914,
-      "forks": 8003,
+      "stars": 130978,
+      "forks": 8008,
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "created_at": "2025-11-16T01:52:04Z"
     },
     {
       "repository": "addyosmani/agent-skills",
       "url": "https://github.com/addyosmani/agent-skills",
-      "stars": 126760,
-      "forks": 13184,
+      "stars": 126782,
+      "forks": 13186,
       "description": "Production-grade engineering skills for AI coding agents.",
       "created_at": "2026-02-15T20:20:26Z"
     },
     {
       "repository": "paperclipai/paperclip",
       "url": "https://github.com/paperclipai/paperclip",
-      "stars": 124380,
-      "forks": 20764,
+      "stars": 124427,
+      "forks": 20775,
       "description": "The open-source app everyone uses to manage agents at work",
       "created_at": "2026-03-02T15:01:51Z"
     },
     {
       "repository": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": 124150,
-      "forks": 10962,
+      "stars": 124168,
+      "forks": 10966,
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "created_at": "2025-08-31T20:50:03Z"
     },
     {
       "repository": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "stars": 114101,
+      "stars": 114152,
       "forks": 7835,
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "created_at": "2026-04-15T05:27:37Z"
@@ -125,88 +125,88 @@
     {
       "repository": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 113855,
-      "forks": 10789,
+      "stars": 113965,
+      "forks": 10815,
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "created_at": "2026-03-10T01:51:06Z"
     },
     {
       "repository": "nexu-io/open-design",
       "url": "https://github.com/nexu-io/open-design",
-      "stars": 113539,
-      "forks": 12694,
+      "stars": 113562,
+      "forks": 12698,
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "created_at": "2026-04-28T04:25:20Z"
     },
     {
       "repository": "KnowifyLab/Understand-Anything",
       "url": "https://github.com/KnowifyLab/Understand-Anything",
-      "stars": 97667,
-      "forks": 8282,
+      "stars": 97690,
+      "forks": 8285,
       "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "created_at": "2026-03-15T02:30:51Z"
     },
     {
       "repository": "career-ops-hq/career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
-      "stars": 90642,
-      "forks": 16377,
+      "stars": 90680,
+      "forks": 16383,
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "created_at": "2026-04-04T18:21:18Z"
     },
     {
       "repository": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 87598,
-      "forks": 7793,
+      "stars": 87667,
+      "forks": 7794,
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "created_at": "2026-01-23T20:37:37Z"
     },
     {
       "repository": "blader/humanizer",
       "url": "https://github.com/blader/humanizer",
-      "stars": 84432,
-      "forks": 6733,
+      "stars": 84485,
+      "forks": 6736,
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "created_at": "2026-01-18T05:30:15Z"
     },
     {
       "repository": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "stars": 84045,
-      "forks": 5671,
+      "stars": 84070,
+      "forks": 5673,
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "created_at": "2026-04-16T18:01:16Z"
     },
     {
       "repository": "ComposioHQ/awesome-claude-skills",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "stars": 82250,
-      "forks": 10551,
+      "stars": 82254,
+      "forks": 10557,
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "created_at": "2025-10-17T07:15:01Z"
     },
     {
       "repository": "Nutlope/hallmark",
       "url": "https://github.com/Nutlope/hallmark",
-      "stars": 72762,
-      "forks": 4235,
+      "stars": 72794,
+      "forks": 4240,
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "created_at": "2026-04-27T20:47:10Z"
     },
     {
       "repository": "code-yeongyu/oh-my-openagent",
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "stars": 71640,
-      "forks": 5859,
+      "stars": 71644,
+      "forks": 5857,
       "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
       "created_at": "2025-12-03T01:40:05Z"
     },
     {
       "repository": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 68469,
-      "forks": 10266,
+      "stars": 68499,
+      "forks": 10273,
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "created_at": "2026-01-15T19:45:23Z"
     }
@@ -217,16 +217,16 @@
       {
         "repository": "doorlessai/explainer-video",
         "url": "https://github.com/doorlessai/explainer-video",
-        "stars": 6456,
-        "forks": 1021,
+        "stars": 6518,
+        "forks": 1030,
         "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
         "created_at": "2026-12-06T11:32:02Z"
       },
       {
         "repository": "googlecreativelab/agent-skills",
         "url": "https://github.com/googlecreativelab/agent-skills",
-        "stars": 307,
-        "forks": 15,
+        "stars": 313,
+        "forks": 16,
         "description": "A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab.",
         "created_at": "2026-12-11T20:27:08Z"
       },
